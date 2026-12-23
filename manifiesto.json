@@ -1,0 +1,10 @@
+{
+  "esquema": 1,
+  "ver": "0.2.0",
+  "nota": "Versión de prueba del esqueleto. Sirve para probar el aviso, la descarga y el instalador. No es una app de verdad.",
+  "com.appaviso.app": {
+    "apk": "https://sam675805-netizen.github.io/esqueleto-prueba/app-aviso.apk",
+    "versionCode": 101,
+    "bytes": 119460
+  }
+}
